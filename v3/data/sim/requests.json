@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "note": "Starting content for the request board and lost and found. SAMPLE entries; delete them when the lab starts using the tool.",
+  "requests": [
+    {"id": "req-sample-1", "author": "sample-bot", "text": "Black PLA is almost gone. Can a student lab staff member restock the filament rack?", "itemId": "pla-black", "furnitureId": "ms-filament", "state": "open", "helpers": [], "created": "2026-12-04T09:00:00Z", "resolved": null, "thanked": null},
+    {"id": "req-sample-2", "author": "sample-bot", "text": "Has anyone seen the camera tripod? It is marked missing.", "itemId": "tripod", "furnitureId": "ms-cabinet-1", "state": "open", "helpers": [], "created": "2026-12-04T10:30:00Z", "resolved": null, "thanked": null}
+  ],
+  "lostFound": [
+    {"id": "lf-sample-1", "reporter": "sample-bot", "description": "Blue water bottle with stickers", "roomId": "maker-space", "furnitureId": "ms-shared-table", "created": "2026-12-04T11:15:00Z", "state": "open", "returnedBy": null, "returned": null}
+  ]
+}

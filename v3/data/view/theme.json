@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "note": "Colours for floors, walls and the outdoors. The map renderer reads these; no colours are hard-coded in code.",
+  "tilesAcross": 44,
+  "minScale": 2,
+  "maxScale": 4,
+  "grass": ["#8cc86b", "#82bf62", "#93cf72"],
+  "path": "#d9d2c3",
+  "hall": {"a": "#dfe3ea", "b": "#d3d8e1", "line": "#c4cad5"},
+  "patio": {"a": "#cfe3b4", "b": "#c4dba6", "line": "#b4cd95"},
+  "wall": {"top": "#f1ece0", "face": "#5b6176", "edge": "#2b2d3a"},
+  "floors": {
+    "maker": {"a": "#f6e3b0", "b": "#efd89f", "line": "#e2c98a"},
+    "shop": {"a": "#f3d79a", "b": "#ebcc88", "line": "#dbbb76"},
+    "staff": {"a": "#e8dcc8", "b": "#dfd1ba", "line": "#cdbfa7"},
+    "class": {"a": "#bfdcef", "b": "#b2d2e9", "line": "#a2c4dc"},
+    "meeting": {"a": "#dcc5ea", "b": "#d1b7e2", "line": "#c2a6d4"},
+    "lecture": {"a": "#bcd9ef", "b": "#aecfe8", "line": "#9fc2dd"},
+    "unmapped": {"a": "#7c818f", "b": "#767b89", "line": "#6c717e"}
+  },
+  "highlight": "#ff4f8b",
+  "selection": "#ffffff",
+  "requestMarker": "#ff9f1c",
+  "lostMarker": "#3fa7ff"
+}

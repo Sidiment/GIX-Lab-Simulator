@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "note": "Seed for the lab's notice board. Lab staff edit these in the app; edits are saved with the world.",
+  "announcements": [
+    {
+      "id": "ann-seed-1",
+      "author": "seed",
+      "title": "Welcome to the GIX Lab map",
+      "text": "Help us record what is on every shelf: open a shelf and tap \"Add an item\". Lab staff approve it, and the most helpful person each month is the lab MVP.",
+      "pinned": true,
+      "auto": false,
+      "at": "2026-12-04T00:00:00Z"
+    }
+  ],
+  "hours": [
+    {
+      "label": "Mon–Thu",
+      "value": "9:00–21:00"
+    },
+    {
+      "label": "Fri",
+      "value": "9:00–18:00"
+    },
+    {
+      "label": "Sat",
+      "value": "12:00–17:00"
+    },
+    {
+      "label": "Sun",
+      "value": "Closed"
+    }
+  ],
+  "schedule": {
+    "columns": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "rows": [
+      {
+        "label": "9–12",
+        "cells": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": "12–15",
+        "cells": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": "15–18",
+        "cells": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": "18–21",
+        "cells": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  }
+}

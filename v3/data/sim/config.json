@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "note": "Change both codes before sharing the server. Student lab staff and lab staff each have their own code.",
+  "onlineTimeoutSeconds": 20,
+  "saveFile": "save/world.json",
+  "staffCodes": {
+    "student-staff": "gix-assist",
+    "staff": "gix-staff"
+  }
+}
