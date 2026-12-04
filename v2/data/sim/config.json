@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "note": "Change staffCode before sharing the server. Anyone who knows it can join as student lab staff or lab staff.",
+  "staffCode": "gix-staff",
+  "onlineTimeoutSeconds": 20,
+  "saveFile": "save/world.json"
+}

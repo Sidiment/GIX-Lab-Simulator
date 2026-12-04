@@ -10,6 +10,7 @@ Each version lives in its own folder and stays playable at its own link. The roo
 
 | Version | Folder | Link |
 |---|---|---|
+| v2 (latest) | [`v2/`](v2/) | https://sidiment.github.io/GIX-Lab-Simulator/v2/ |
 | v1 | [`v1/`](v1/) | https://sidiment.github.io/GIX-Lab-Simulator/v1/ |
 
 To publish a new version, add its folder (for example `v2/`) and point `index.html` at it.
@@ -20,11 +21,11 @@ The GitHub Pages link runs in **single-player mode**: the game runs in your brow
 Real-time multiplayer needs the small Node server in each version folder:
 
 ```
-cd v1
+cd v2
 node server/server.js   # then open http://localhost:8080
 ```
 
-Anyone on the same Wi-Fi can open the network address the server prints. See [`v1/README.md`](v1/README.md) for controls and details.
+Anyone on the same Wi-Fi can open the network address the server prints. See [`v2/README.md`](v2/README.md) for controls and details.
 
 ## Feedback
 

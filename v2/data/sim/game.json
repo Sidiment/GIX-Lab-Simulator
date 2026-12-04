@@ -1,0 +1,124 @@
+{
+  "version": 2,
+  "note": "All tuning for the game layer. Change numbers here, not in code.",
+  "points": {
+    "find": 5,
+    "updateStatus": 3,
+    "moveItem": 3,
+    "restock": 10,
+    "postRequest": 1,
+    "helpRequest": 10,
+    "reportLost": 5,
+    "returnLost": 10
+  },
+  "cooldownMinutes": 30,
+  "cooldownActions": [
+    "updateStatus",
+    "moveItem",
+    "find"
+  ],
+  "findRadiusTiles": 2.5,
+  "permissions": {
+    "restock": [
+      "student-staff",
+      "staff"
+    ],
+    "manageAnyRequest": [
+      "staff"
+    ],
+    "editLayout": [
+      "staff"
+    ]
+  },
+  "labGoal": {
+    "label": "Lab goal this month",
+    "target": 150,
+    "countsActions": [
+      "updateStatus",
+      "moveItem",
+      "restock",
+      "helpRequest",
+      "returnLost",
+      "find"
+    ]
+  },
+  "badges": [
+    {
+      "id": "first-find",
+      "name": "First find",
+      "icon": "magnifier",
+      "desc": "Found your first item on the map",
+      "counter": "find",
+      "atLeast": 1
+    },
+    {
+      "id": "explorer",
+      "name": "Explorer",
+      "icon": "map",
+      "desc": "Found 10 items on the map",
+      "counter": "find",
+      "atLeast": 10
+    },
+    {
+      "id": "keeper",
+      "name": "Keeper",
+      "icon": "check",
+      "desc": "Updated 10 item statuses or locations",
+      "counter": "upkeep",
+      "atLeast": 10
+    },
+    {
+      "id": "helper",
+      "name": "Helping hand",
+      "icon": "heart",
+      "desc": "Helped with 3 requests",
+      "counter": "helpRequest",
+      "atLeast": 3
+    },
+    {
+      "id": "restocker",
+      "name": "Restocker",
+      "icon": "box",
+      "desc": "Restocked 5 times",
+      "counter": "restock",
+      "atLeast": 5
+    },
+    {
+      "id": "samaritan",
+      "name": "Good samaritan",
+      "icon": "star",
+      "desc": "Returned a lost item",
+      "counter": "returnLost",
+      "atLeast": 1
+    }
+  ],
+  "counterGroups": {
+    "upkeep": [
+      "updateStatus",
+      "moveItem"
+    ]
+  },
+  "roles": [
+    {
+      "id": "student",
+      "needsCode": false,
+      "tag": "",
+      "colour": "#2b2d3a",
+      "textColour": "#ffffff"
+    },
+    {
+      "id": "student-staff",
+      "needsCode": true,
+      "tag": "\u25c6",
+      "colour": "#3b6fd0",
+      "textColour": "#ffffff"
+    },
+    {
+      "id": "staff",
+      "needsCode": true,
+      "tag": "\u2605",
+      "colour": "#d0473b",
+      "textColour": "#ffffff"
+    }
+  ]
+}

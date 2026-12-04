@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "note": "SAMPLE tutorials. Replace with the lab's own instructions. Machines marked training: true must only be used after sign-off from lab staff.",
+  "tutorials": {
+    "3d-printer": {"title": "Printing on the 3D printer", "training": false, "steps": ["Slice your model and export G-code for this printer.", "Check the bed is clean and the right filament is loaded.", "Start the print and watch the first layer go down.", "Stay nearby for the first 10 minutes. Mark the printer 'in use' in the item panel.", "When done, let the bed cool, remove the part, and mark the printer 'available'."]},
+    "soldering": {"title": "Using the soldering station", "training": false, "steps": ["Wear safety glasses and turn on the fume extractor.", "Set the temperature for your solder and let the tip heat up.", "Tin the tip, heat the joint, then feed solder into the joint, not the tip.", "Return the iron to its stand between joints.", "Turn the station off and clean the tip when you leave."]},
+    "robot-arm": {"title": "Working with the desktop robot arm", "training": true, "steps": ["Ask lab staff for a first-time walkthrough.", "Clear the arm's reach of tools and cables before powering on.", "Keep the emergency stop within reach while it moves.", "Home the arm before shutting it down."]},
+    "cnc-router": {"title": "CNC router basics", "training": true, "steps": ["Only use the router after training sign-off from lab staff.", "Secure the stock and check the bit is tight.", "Zero X, Y and Z, then run an air pass above the stock.", "Never leave the machine while it is cutting.", "Vacuum the bed and log any broken bits."]},
+    "table-saw": {"title": "Table saw safety", "training": true, "steps": ["Only use the saw after training sign-off from lab staff.", "Wear safety glasses and hearing protection; no gloves or loose sleeves.", "Use the fence and a push stick; never reach over the blade.", "Lower the blade and clear the table when finished."]},
+    "hot-glue-gun": {"title": "Hot glue gun", "training": false, "steps": ["Plug in on a heat-proof mat and wait about 3 minutes.", "Glue in short beads; the nozzle is hot.", "Unplug and return it to its shelf when done."]},
+    "multimeter": {"title": "Measuring with the multimeter", "training": false, "steps": ["Pick the mode (voltage, resistance, continuity) before probing.", "For current, move the red lead to the current jack, then move it back after.", "Turn the dial to OFF when done to save the battery."]},
+    "calipers": {"title": "Digital calipers", "training": false, "steps": ["Close the jaws and press zero.", "Measure outside, inside or depth with the matching jaws.", "Switch off and store in the case."]},
+    "oscilloscope": {"title": "Oscilloscope quick start", "training": false, "steps": ["Connect the probe ground clip to circuit ground first.", "Press Auto Set to find the signal.", "Adjust volts per division and time per division to zoom.", "Return the probes to the drawer when done."]},
+    "arduino-first-sketch": {"title": "Your first Arduino sketch", "training": false, "steps": ["Install the Arduino IDE on your laptop.", "Plug in the board over USB and pick 'Arduino Uno' as the board.", "Open File > Examples > Basics > Blink and upload it.", "Return the board to its shelf, or mark it 'in use' if you keep it at your bench."]}
+  }
+}
