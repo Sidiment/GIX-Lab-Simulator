@@ -1,0 +1,1574 @@
+{
+ "version": 1,
+ "note": "Rooms by function, read from the reference picture (art-direction-preview.png). Not a measured survey; to be corrected from the floor plan.",
+ "tileSize": 16,
+ "world": {
+  "w": 88,
+  "h": 58
+ },
+ "spawn": {
+  "x": 47.5,
+  "y": 27.5
+ },
+ "types": {
+  "wall-shelf-h": {
+   "w": 4,
+   "h": 1,
+   "label": "Wall shelf",
+   "slots": [
+    "Top shelf",
+    "Middle shelf",
+    "Bottom shelf"
+   ]
+  },
+  "wall-shelf-v": {
+   "w": 1,
+   "h": 4,
+   "label": "Side shelf",
+   "slots": [
+    "Top shelf",
+    "Middle shelf",
+    "Bottom shelf"
+   ]
+  },
+  "robot-bench": {
+   "w": 4,
+   "h": 2,
+   "label": "Robot bench",
+   "slots": [
+    "Bench top",
+    "Drawer"
+   ]
+  },
+  "long-table": {
+   "w": 2,
+   "h": 6,
+   "label": "Shared table",
+   "slots": [
+    "Table top",
+    "Under shelf"
+   ]
+  },
+  "tool-cart": {
+   "w": 2,
+   "h": 2,
+   "label": "Tool cart",
+   "slots": [
+    "Top tray",
+    "Drawer 1",
+    "Drawer 2",
+    "Drawer 3"
+   ]
+  },
+  "storage-rack": {
+   "w": 2,
+   "h": 3,
+   "label": "Storage rack",
+   "slots": [
+    "Shelf 1",
+    "Shelf 2",
+    "Shelf 3"
+   ]
+  },
+  "cabinet": {
+   "w": 2,
+   "h": 3,
+   "label": "Cabinet",
+   "slots": [
+    "Upper shelf",
+    "Lower shelf"
+   ]
+  },
+  "printer-3d": {
+   "w": 2,
+   "h": 2,
+   "label": "3D printer",
+   "slots": [
+    "Printer"
+   ]
+  },
+  "filament-rack": {
+   "w": 2,
+   "h": 2,
+   "label": "Filament rack",
+   "slots": [
+    "Rack"
+   ]
+  },
+  "request-board": {
+   "w": 3,
+   "h": 1,
+   "label": "Request board",
+   "slots": [],
+   "opens": "requests"
+  },
+  "lost-found-box": {
+   "w": 2,
+   "h": 1,
+   "label": "Lost and found box",
+   "slots": [],
+   "opens": "lostfound"
+  },
+  "cnc-router": {
+   "w": 4,
+   "h": 3,
+   "label": "CNC router",
+   "slots": [
+    "Machine",
+    "Tool holder"
+   ]
+  },
+  "table-saw": {
+   "w": 3,
+   "h": 2,
+   "label": "Table saw",
+   "slots": [
+    "Machine"
+   ]
+  },
+  "workbench": {
+   "w": 3,
+   "h": 2,
+   "label": "Workbench",
+   "slots": [
+    "Bench top",
+    "Pegboard"
+   ]
+  },
+  "solder-station": {
+   "w": 3,
+   "h": 2,
+   "label": "Soldering bench",
+   "slots": [
+    "Bench top",
+    "Drawer"
+   ]
+  },
+  "scope-bench": {
+   "w": 3,
+   "h": 2,
+   "label": "Test bench",
+   "slots": [
+    "Bench top",
+    "Drawer"
+   ]
+  },
+  "stool": {
+   "w": 1,
+   "h": 1,
+   "label": "Stool",
+   "decor": true,
+   "block": false
+  },
+  "chair": {
+   "w": 1,
+   "h": 1,
+   "label": "Chair",
+   "decor": true,
+   "block": false
+  },
+  "plant": {
+   "w": 1,
+   "h": 1,
+   "label": "Plant",
+   "decor": true
+  },
+  "desk": {
+   "w": 2,
+   "h": 1,
+   "label": "Desk",
+   "decor": true
+  },
+  "round-table": {
+   "w": 2,
+   "h": 2,
+   "label": "Round table",
+   "decor": true
+  },
+  "sofa": {
+   "w": 3,
+   "h": 1,
+   "label": "Sofa",
+   "decor": true
+  },
+  "meeting-table": {
+   "w": 5,
+   "h": 2,
+   "label": "Meeting table",
+   "decor": true
+  },
+  "lecture-row": {
+   "w": 6,
+   "h": 1,
+   "label": "Lecture row",
+   "decor": true
+  },
+  "lectern": {
+   "w": 2,
+   "h": 1,
+   "label": "Lectern",
+   "decor": true
+  },
+  "bench-outdoor": {
+   "w": 3,
+   "h": 1,
+   "label": "Bench",
+   "decor": true
+  }
+ },
+ "rooms": [
+  {
+   "id": "maker-space",
+   "title": "Maker space",
+   "kind": "maker",
+   "detail": "full",
+   "x": 30,
+   "y": 1,
+   "w": 36,
+   "h": 25,
+   "doors": [
+    [
+     46,
+     25
+    ],
+    [
+     47,
+     25
+    ],
+    [
+     48,
+     25
+    ],
+    [
+     49,
+     25
+    ]
+   ]
+  },
+  {
+   "id": "classroom",
+   "title": "Classroom",
+   "kind": "class",
+   "detail": "landmark",
+   "x": 1,
+   "y": 29,
+   "w": 20,
+   "h": 12,
+   "doors": [
+    [
+     20,
+     34
+    ],
+    [
+     20,
+     35
+    ]
+   ]
+  },
+  {
+   "id": "collab",
+   "title": "Collaboration space",
+   "kind": "class",
+   "detail": "landmark",
+   "x": 1,
+   "y": 41,
+   "w": 20,
+   "h": 12,
+   "doors": [
+    [
+     20,
+     46
+    ],
+    [
+     20,
+     47
+    ]
+   ]
+  },
+  {
+   "id": "unmapped-1",
+   "title": "Not mapped yet",
+   "kind": "unmapped",
+   "detail": "none",
+   "x": 24,
+   "y": 29,
+   "w": 9,
+   "h": 9,
+   "doors": []
+  },
+  {
+   "id": "unmapped-2",
+   "title": "Not mapped yet",
+   "kind": "unmapped",
+   "detail": "none",
+   "x": 33,
+   "y": 29,
+   "w": 8,
+   "h": 10,
+   "doors": []
+  },
+  {
+   "id": "unmapped-3",
+   "title": "Not mapped yet",
+   "kind": "unmapped",
+   "detail": "none",
+   "x": 33,
+   "y": 39,
+   "w": 8,
+   "h": 9,
+   "doors": []
+  },
+  {
+   "id": "meeting",
+   "title": "Meeting room",
+   "kind": "meeting",
+   "detail": "landmark",
+   "x": 24,
+   "y": 38,
+   "w": 9,
+   "h": 10,
+   "doors": [
+    [
+     24,
+     42
+    ],
+    [
+     24,
+     43
+    ]
+   ]
+  },
+  {
+   "id": "cnc-1",
+   "title": "CNC room",
+   "kind": "shop",
+   "detail": "items",
+   "x": 41,
+   "y": 29,
+   "w": 8,
+   "h": 10,
+   "doors": [
+    [
+     44,
+     29
+    ],
+    [
+     45,
+     29
+    ],
+    [
+     44,
+     38
+    ],
+    [
+     45,
+     38
+    ]
+   ]
+  },
+  {
+   "id": "cnc-2",
+   "title": "CNC room",
+   "kind": "shop",
+   "detail": "items",
+   "x": 41,
+   "y": 38,
+   "w": 8,
+   "h": 10,
+   "doors": [
+    [
+     44,
+     38
+    ],
+    [
+     45,
+     38
+    ]
+   ]
+  },
+  {
+   "id": "wood-shop",
+   "title": "Wood shop",
+   "kind": "shop",
+   "detail": "items",
+   "x": 49,
+   "y": 29,
+   "w": 10,
+   "h": 19,
+   "doors": [
+    [
+     50,
+     29
+    ],
+    [
+     51,
+     29
+    ]
+   ],
+   "labelX": 51.5
+  },
+  {
+   "id": "staff-room",
+   "title": "Lab staff room",
+   "kind": "staff",
+   "detail": "items",
+   "x": 54,
+   "y": 29,
+   "w": 5,
+   "h": 6,
+   "doors": [
+    [
+     56,
+     34
+    ]
+   ]
+  },
+  {
+   "id": "electronics",
+   "title": "Electronics room",
+   "kind": "shop",
+   "detail": "items",
+   "x": 62,
+   "y": 29,
+   "w": 7,
+   "h": 15,
+   "doors": [
+    [
+     62,
+     33
+    ],
+    [
+     62,
+     34
+    ]
+   ]
+  },
+  {
+   "id": "lecture",
+   "title": "Lecture hall",
+   "kind": "lecture",
+   "detail": "landmark",
+   "x": 69,
+   "y": 29,
+   "w": 17,
+   "h": 20,
+   "doors": [
+    [
+     72,
+     29
+    ],
+    [
+     73,
+     29
+    ]
+   ]
+  }
+ ],
+ "halls": [
+  {
+   "id": "hall-north",
+   "x": 1,
+   "y": 26,
+   "w": 86,
+   "h": 3
+  },
+  {
+   "id": "hall-west",
+   "x": 21,
+   "y": 29,
+   "w": 3,
+   "h": 27
+  },
+  {
+   "id": "hall-centre",
+   "x": 59,
+   "y": 29,
+   "w": 3,
+   "h": 20
+  },
+  {
+   "id": "hall-south",
+   "x": 1,
+   "y": 53,
+   "w": 86,
+   "h": 3
+  },
+  {
+   "id": "patio",
+   "x": 24,
+   "y": 48,
+   "w": 35,
+   "h": 5,
+   "kind": "patio"
+  },
+  {
+   "id": "entrance",
+   "x": 36,
+   "y": 56,
+   "w": 4,
+   "h": 2
+  }
+ ],
+ "furniture": [
+  {
+   "id": "ms-shelf-n1",
+   "room": "maker-space",
+   "type": "wall-shelf-h",
+   "x": 32,
+   "y": 2,
+   "label": "North shelf 1"
+  },
+  {
+   "id": "ms-shelf-n2",
+   "room": "maker-space",
+   "type": "wall-shelf-h",
+   "x": 36,
+   "y": 2,
+   "label": "North shelf 2"
+  },
+  {
+   "id": "ms-shelf-n3",
+   "room": "maker-space",
+   "type": "wall-shelf-h",
+   "x": 40,
+   "y": 2,
+   "label": "North shelf 3"
+  },
+  {
+   "id": "ms-shelf-n4",
+   "room": "maker-space",
+   "type": "wall-shelf-h",
+   "x": 52,
+   "y": 2,
+   "label": "North shelf 4"
+  },
+  {
+   "id": "ms-shelf-n5",
+   "room": "maker-space",
+   "type": "wall-shelf-h",
+   "x": 56,
+   "y": 2,
+   "label": "North shelf 5"
+  },
+  {
+   "id": "ms-shelf-n6",
+   "room": "maker-space",
+   "type": "wall-shelf-h",
+   "x": 60,
+   "y": 2,
+   "label": "North shelf 6"
+  },
+  {
+   "id": "maker-space-plant-7",
+   "room": "maker-space",
+   "type": "plant",
+   "x": 44,
+   "y": 2
+  },
+  {
+   "id": "ms-request-board",
+   "room": "maker-space",
+   "type": "request-board",
+   "x": 46,
+   "y": 2
+  },
+  {
+   "id": "maker-space-plant-9",
+   "room": "maker-space",
+   "type": "plant",
+   "x": 50,
+   "y": 2
+  },
+  {
+   "id": "ms-shelf-w1",
+   "room": "maker-space",
+   "type": "wall-shelf-v",
+   "x": 31,
+   "y": 5,
+   "label": "West shelf 1"
+  },
+  {
+   "id": "ms-shelf-e1",
+   "room": "maker-space",
+   "type": "wall-shelf-v",
+   "x": 64,
+   "y": 5,
+   "label": "East shelf 1"
+  },
+  {
+   "id": "ms-shelf-w2",
+   "room": "maker-space",
+   "type": "wall-shelf-v",
+   "x": 31,
+   "y": 10,
+   "label": "West shelf 2"
+  },
+  {
+   "id": "ms-shelf-e2",
+   "room": "maker-space",
+   "type": "wall-shelf-v",
+   "x": 64,
+   "y": 10,
+   "label": "East shelf 2"
+  },
+  {
+   "id": "ms-shelf-w3",
+   "room": "maker-space",
+   "type": "wall-shelf-v",
+   "x": 31,
+   "y": 15,
+   "label": "West shelf 3"
+  },
+  {
+   "id": "ms-shelf-e3",
+   "room": "maker-space",
+   "type": "wall-shelf-v",
+   "x": 64,
+   "y": 15,
+   "label": "East shelf 3"
+  },
+  {
+   "id": "ms-robot-1",
+   "room": "maker-space",
+   "type": "robot-bench",
+   "x": 34,
+   "y": 6,
+   "label": "Robot bench 1"
+  },
+  {
+   "id": "maker-space-stool-17",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 35,
+   "y": 8
+  },
+  {
+   "id": "maker-space-stool-18",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 37,
+   "y": 8
+  },
+  {
+   "id": "ms-robot-4",
+   "room": "maker-space",
+   "type": "robot-bench",
+   "x": 55,
+   "y": 6,
+   "label": "Robot bench 4"
+  },
+  {
+   "id": "maker-space-stool-20",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 56,
+   "y": 8
+  },
+  {
+   "id": "maker-space-stool-21",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 58,
+   "y": 8
+  },
+  {
+   "id": "ms-robot-2",
+   "room": "maker-space",
+   "type": "robot-bench",
+   "x": 34,
+   "y": 11,
+   "label": "Robot bench 2"
+  },
+  {
+   "id": "maker-space-stool-23",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 35,
+   "y": 13
+  },
+  {
+   "id": "maker-space-stool-24",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 37,
+   "y": 13
+  },
+  {
+   "id": "ms-robot-5",
+   "room": "maker-space",
+   "type": "robot-bench",
+   "x": 55,
+   "y": 11,
+   "label": "Robot bench 5"
+  },
+  {
+   "id": "maker-space-stool-26",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 56,
+   "y": 13
+  },
+  {
+   "id": "maker-space-stool-27",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 58,
+   "y": 13
+  },
+  {
+   "id": "ms-robot-3",
+   "room": "maker-space",
+   "type": "robot-bench",
+   "x": 34,
+   "y": 16,
+   "label": "Robot bench 3"
+  },
+  {
+   "id": "maker-space-stool-29",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 35,
+   "y": 18
+  },
+  {
+   "id": "maker-space-stool-30",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 37,
+   "y": 18
+  },
+  {
+   "id": "ms-robot-6",
+   "room": "maker-space",
+   "type": "robot-bench",
+   "x": 55,
+   "y": 16,
+   "label": "Robot bench 6"
+  },
+  {
+   "id": "maker-space-stool-32",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 56,
+   "y": 18
+  },
+  {
+   "id": "maker-space-stool-33",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 58,
+   "y": 18
+  },
+  {
+   "id": "ms-shared-table",
+   "room": "maker-space",
+   "type": "long-table",
+   "x": 46,
+   "y": 8,
+   "label": "Shared table"
+  },
+  {
+   "id": "maker-space-stool-35",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 45,
+   "y": 9
+  },
+  {
+   "id": "maker-space-stool-36",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 48,
+   "y": 9
+  },
+  {
+   "id": "maker-space-stool-37",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 45,
+   "y": 11
+  },
+  {
+   "id": "maker-space-stool-38",
+   "room": "maker-space",
+   "type": "stool",
+   "x": 48,
+   "y": 11
+  },
+  {
+   "id": "ms-tool-cart-1",
+   "room": "maker-space",
+   "type": "tool-cart",
+   "x": 36,
+   "y": 21,
+   "label": "Tool cart 1"
+  },
+  {
+   "id": "ms-rack-1",
+   "room": "maker-space",
+   "type": "storage-rack",
+   "x": 40,
+   "y": 21,
+   "label": "Storage rack 1"
+  },
+  {
+   "id": "ms-rack-2",
+   "room": "maker-space",
+   "type": "storage-rack",
+   "x": 43,
+   "y": 21,
+   "label": "Storage rack 2"
+  },
+  {
+   "id": "ms-printer-1",
+   "room": "maker-space",
+   "type": "printer-3d",
+   "x": 50,
+   "y": 21,
+   "label": "3D printer 1"
+  },
+  {
+   "id": "ms-printer-2",
+   "room": "maker-space",
+   "type": "printer-3d",
+   "x": 53,
+   "y": 21,
+   "label": "3D printer 2"
+  },
+  {
+   "id": "ms-filament",
+   "room": "maker-space",
+   "type": "filament-rack",
+   "x": 56,
+   "y": 22,
+   "label": "Filament rack"
+  },
+  {
+   "id": "ms-cabinet-1",
+   "room": "maker-space",
+   "type": "cabinet",
+   "x": 60,
+   "y": 21,
+   "label": "Cabinet"
+  },
+  {
+   "id": "ms-lost-found",
+   "room": "maker-space",
+   "type": "lost-found-box",
+   "x": 32,
+   "y": 23
+  },
+  {
+   "id": "ms-tool-cart-2",
+   "room": "maker-space",
+   "type": "tool-cart",
+   "x": 62,
+   "y": 11,
+   "label": "Tool cart 2"
+  },
+  {
+   "id": "cnc-router-1",
+   "room": "cnc-1",
+   "type": "cnc-router",
+   "x": 42,
+   "y": 31,
+   "label": "CNC router 1"
+  },
+  {
+   "id": "cnc-rack-1",
+   "room": "cnc-1",
+   "type": "wall-shelf-v",
+   "x": 47,
+   "y": 33,
+   "label": "Bit and stock shelf"
+  },
+  {
+   "id": "cnc-bench-1",
+   "room": "cnc-1",
+   "type": "workbench",
+   "x": 42,
+   "y": 35,
+   "label": "Setup bench"
+  },
+  {
+   "id": "cnc-router-2",
+   "room": "cnc-2",
+   "type": "cnc-router",
+   "x": 42,
+   "y": 41,
+   "label": "CNC router 2"
+  },
+  {
+   "id": "cnc-cabinet",
+   "room": "cnc-2",
+   "type": "cabinet",
+   "x": 46,
+   "y": 43,
+   "label": "Tooling cabinet"
+  },
+  {
+   "id": "cnc-2-plant-3",
+   "room": "cnc-2",
+   "type": "plant",
+   "x": 42,
+   "y": 45
+  },
+  {
+   "id": "wood-shelf-1",
+   "room": "wood-shop",
+   "type": "wall-shelf-v",
+   "x": 57,
+   "y": 38,
+   "label": "Lumber shelf"
+  },
+  {
+   "id": "wood-saw",
+   "room": "wood-shop",
+   "type": "table-saw",
+   "x": 50,
+   "y": 37,
+   "label": "Table saw"
+  },
+  {
+   "id": "wood-rack",
+   "room": "wood-shop",
+   "type": "storage-rack",
+   "x": 55,
+   "y": 36,
+   "label": "Supply rack"
+  },
+  {
+   "id": "wood-bench-1",
+   "room": "wood-shop",
+   "type": "workbench",
+   "x": 50,
+   "y": 42,
+   "label": "Workbench 1"
+  },
+  {
+   "id": "wood-bench-2",
+   "room": "wood-shop",
+   "type": "workbench",
+   "x": 54,
+   "y": 42,
+   "label": "Workbench 2"
+  },
+  {
+   "id": "wood-cart",
+   "room": "wood-shop",
+   "type": "tool-cart",
+   "x": 52,
+   "y": 31,
+   "label": "Clamp cart"
+  },
+  {
+   "id": "staff-cabinet",
+   "room": "staff-room",
+   "type": "cabinet",
+   "x": 55,
+   "y": 30,
+   "label": "Staff cabinet"
+  },
+  {
+   "id": "staff-room-plant-2",
+   "room": "staff-room",
+   "type": "plant",
+   "x": 57,
+   "y": 33
+  },
+  {
+   "id": "elec-solder-1",
+   "room": "electronics",
+   "type": "solder-station",
+   "x": 63,
+   "y": 31,
+   "label": "Soldering bench 1"
+  },
+  {
+   "id": "elec-solder-2",
+   "room": "electronics",
+   "type": "solder-station",
+   "x": 63,
+   "y": 35,
+   "label": "Soldering bench 2"
+  },
+  {
+   "id": "elec-scope",
+   "room": "electronics",
+   "type": "scope-bench",
+   "x": 63,
+   "y": 38,
+   "label": "Test bench"
+  },
+  {
+   "id": "elec-rack",
+   "room": "electronics",
+   "type": "storage-rack",
+   "x": 66,
+   "y": 31,
+   "label": "Parts rack"
+  },
+  {
+   "id": "elec-cabinet",
+   "room": "electronics",
+   "type": "cabinet",
+   "x": 66,
+   "y": 39,
+   "label": "Component cabinet"
+  },
+  {
+   "id": "classroom-desk-1",
+   "room": "classroom",
+   "type": "desk",
+   "x": 3,
+   "y": 31
+  },
+  {
+   "id": "classroom-chair-2",
+   "room": "classroom",
+   "type": "chair",
+   "x": 3,
+   "y": 32
+  },
+  {
+   "id": "classroom-chair-3",
+   "room": "classroom",
+   "type": "chair",
+   "x": 4,
+   "y": 32
+  },
+  {
+   "id": "classroom-desk-4",
+   "room": "classroom",
+   "type": "desk",
+   "x": 7,
+   "y": 31
+  },
+  {
+   "id": "classroom-chair-5",
+   "room": "classroom",
+   "type": "chair",
+   "x": 7,
+   "y": 32
+  },
+  {
+   "id": "classroom-chair-6",
+   "room": "classroom",
+   "type": "chair",
+   "x": 8,
+   "y": 32
+  },
+  {
+   "id": "classroom-desk-7",
+   "room": "classroom",
+   "type": "desk",
+   "x": 11,
+   "y": 31
+  },
+  {
+   "id": "classroom-chair-8",
+   "room": "classroom",
+   "type": "chair",
+   "x": 11,
+   "y": 32
+  },
+  {
+   "id": "classroom-chair-9",
+   "room": "classroom",
+   "type": "chair",
+   "x": 12,
+   "y": 32
+  },
+  {
+   "id": "classroom-desk-10",
+   "room": "classroom",
+   "type": "desk",
+   "x": 15,
+   "y": 31
+  },
+  {
+   "id": "classroom-chair-11",
+   "room": "classroom",
+   "type": "chair",
+   "x": 15,
+   "y": 32
+  },
+  {
+   "id": "classroom-chair-12",
+   "room": "classroom",
+   "type": "chair",
+   "x": 16,
+   "y": 32
+  },
+  {
+   "id": "classroom-desk-13",
+   "room": "classroom",
+   "type": "desk",
+   "x": 3,
+   "y": 34
+  },
+  {
+   "id": "classroom-chair-14",
+   "room": "classroom",
+   "type": "chair",
+   "x": 3,
+   "y": 35
+  },
+  {
+   "id": "classroom-chair-15",
+   "room": "classroom",
+   "type": "chair",
+   "x": 4,
+   "y": 35
+  },
+  {
+   "id": "classroom-desk-16",
+   "room": "classroom",
+   "type": "desk",
+   "x": 7,
+   "y": 34
+  },
+  {
+   "id": "classroom-chair-17",
+   "room": "classroom",
+   "type": "chair",
+   "x": 7,
+   "y": 35
+  },
+  {
+   "id": "classroom-chair-18",
+   "room": "classroom",
+   "type": "chair",
+   "x": 8,
+   "y": 35
+  },
+  {
+   "id": "classroom-desk-19",
+   "room": "classroom",
+   "type": "desk",
+   "x": 11,
+   "y": 34
+  },
+  {
+   "id": "classroom-chair-20",
+   "room": "classroom",
+   "type": "chair",
+   "x": 11,
+   "y": 35
+  },
+  {
+   "id": "classroom-chair-21",
+   "room": "classroom",
+   "type": "chair",
+   "x": 12,
+   "y": 35
+  },
+  {
+   "id": "classroom-desk-22",
+   "room": "classroom",
+   "type": "desk",
+   "x": 15,
+   "y": 34
+  },
+  {
+   "id": "classroom-chair-23",
+   "room": "classroom",
+   "type": "chair",
+   "x": 15,
+   "y": 35
+  },
+  {
+   "id": "classroom-chair-24",
+   "room": "classroom",
+   "type": "chair",
+   "x": 16,
+   "y": 35
+  },
+  {
+   "id": "classroom-desk-25",
+   "room": "classroom",
+   "type": "desk",
+   "x": 3,
+   "y": 37
+  },
+  {
+   "id": "classroom-chair-26",
+   "room": "classroom",
+   "type": "chair",
+   "x": 3,
+   "y": 38
+  },
+  {
+   "id": "classroom-chair-27",
+   "room": "classroom",
+   "type": "chair",
+   "x": 4,
+   "y": 38
+  },
+  {
+   "id": "classroom-desk-28",
+   "room": "classroom",
+   "type": "desk",
+   "x": 7,
+   "y": 37
+  },
+  {
+   "id": "classroom-chair-29",
+   "room": "classroom",
+   "type": "chair",
+   "x": 7,
+   "y": 38
+  },
+  {
+   "id": "classroom-chair-30",
+   "room": "classroom",
+   "type": "chair",
+   "x": 8,
+   "y": 38
+  },
+  {
+   "id": "classroom-desk-31",
+   "room": "classroom",
+   "type": "desk",
+   "x": 11,
+   "y": 37
+  },
+  {
+   "id": "classroom-chair-32",
+   "room": "classroom",
+   "type": "chair",
+   "x": 11,
+   "y": 38
+  },
+  {
+   "id": "classroom-chair-33",
+   "room": "classroom",
+   "type": "chair",
+   "x": 12,
+   "y": 38
+  },
+  {
+   "id": "classroom-desk-34",
+   "room": "classroom",
+   "type": "desk",
+   "x": 15,
+   "y": 37
+  },
+  {
+   "id": "classroom-chair-35",
+   "room": "classroom",
+   "type": "chair",
+   "x": 15,
+   "y": 38
+  },
+  {
+   "id": "classroom-chair-36",
+   "room": "classroom",
+   "type": "chair",
+   "x": 16,
+   "y": 38
+  },
+  {
+   "id": "collab-round-table-1",
+   "room": "collab",
+   "type": "round-table",
+   "x": 3,
+   "y": 43
+  },
+  {
+   "id": "collab-round-table-2",
+   "room": "collab",
+   "type": "round-table",
+   "x": 8,
+   "y": 43
+  },
+  {
+   "id": "collab-round-table-3",
+   "room": "collab",
+   "type": "round-table",
+   "x": 13,
+   "y": 43
+  },
+  {
+   "id": "collab-round-table-4",
+   "room": "collab",
+   "type": "round-table",
+   "x": 3,
+   "y": 48
+  },
+  {
+   "id": "collab-round-table-5",
+   "room": "collab",
+   "type": "round-table",
+   "x": 8,
+   "y": 48
+  },
+  {
+   "id": "collab-round-table-6",
+   "room": "collab",
+   "type": "round-table",
+   "x": 13,
+   "y": 48
+  },
+  {
+   "id": "collab-sofa-7",
+   "room": "collab",
+   "type": "sofa",
+   "x": 16,
+   "y": 50
+  },
+  {
+   "id": "collab-plant-8",
+   "room": "collab",
+   "type": "plant",
+   "x": 2,
+   "y": 51
+  },
+  {
+   "id": "collab-plant-9",
+   "room": "collab",
+   "type": "plant",
+   "x": 18,
+   "y": 42
+  },
+  {
+   "id": "meeting-meeting-table-1",
+   "room": "meeting",
+   "type": "meeting-table",
+   "x": 26,
+   "y": 41
+  },
+  {
+   "id": "meeting-chair-2",
+   "room": "meeting",
+   "type": "chair",
+   "x": 26,
+   "y": 40
+  },
+  {
+   "id": "meeting-chair-3",
+   "room": "meeting",
+   "type": "chair",
+   "x": 26,
+   "y": 43
+  },
+  {
+   "id": "meeting-chair-4",
+   "room": "meeting",
+   "type": "chair",
+   "x": 28,
+   "y": 40
+  },
+  {
+   "id": "meeting-chair-5",
+   "room": "meeting",
+   "type": "chair",
+   "x": 28,
+   "y": 43
+  },
+  {
+   "id": "meeting-chair-6",
+   "room": "meeting",
+   "type": "chair",
+   "x": 30,
+   "y": 40
+  },
+  {
+   "id": "meeting-chair-7",
+   "room": "meeting",
+   "type": "chair",
+   "x": 30,
+   "y": 43
+  },
+  {
+   "id": "lecture-lectern-1",
+   "room": "lecture",
+   "type": "lectern",
+   "x": 71,
+   "y": 31
+  },
+  {
+   "id": "lecture-lecture-row-2",
+   "room": "lecture",
+   "type": "lecture-row",
+   "x": 73,
+   "y": 33
+  },
+  {
+   "id": "lecture-lecture-row-3",
+   "room": "lecture",
+   "type": "lecture-row",
+   "x": 74,
+   "y": 35
+  },
+  {
+   "id": "lecture-lecture-row-4",
+   "room": "lecture",
+   "type": "lecture-row",
+   "x": 73,
+   "y": 37
+  },
+  {
+   "id": "lecture-lecture-row-5",
+   "room": "lecture",
+   "type": "lecture-row",
+   "x": 74,
+   "y": 39
+  },
+  {
+   "id": "lecture-lecture-row-6",
+   "room": "lecture",
+   "type": "lecture-row",
+   "x": 73,
+   "y": 41
+  },
+  {
+   "id": "lecture-lecture-row-7",
+   "room": "lecture",
+   "type": "lecture-row",
+   "x": 74,
+   "y": 43
+  },
+  {
+   "id": "lecture-plant-8",
+   "room": "lecture",
+   "type": "plant",
+   "x": 84,
+   "y": 30
+  },
+  {
+   "id": "lecture-plant-9",
+   "room": "lecture",
+   "type": "plant",
+   "x": 70,
+   "y": 47
+  },
+  {
+   "id": "patio-bench-outdoor-1",
+   "room": "patio",
+   "type": "bench-outdoor",
+   "x": 27,
+   "y": 49
+  },
+  {
+   "id": "patio-bench-outdoor-2",
+   "room": "patio",
+   "type": "bench-outdoor",
+   "x": 39,
+   "y": 49
+  },
+  {
+   "id": "patio-bench-outdoor-3",
+   "room": "patio",
+   "type": "bench-outdoor",
+   "x": 51,
+   "y": 49
+  },
+  {
+   "id": "patio-plant-4",
+   "room": "patio",
+   "type": "plant",
+   "x": 25,
+   "y": 49
+  },
+  {
+   "id": "patio-plant-5",
+   "room": "patio",
+   "type": "plant",
+   "x": 33,
+   "y": 49
+  },
+  {
+   "id": "patio-plant-6",
+   "room": "patio",
+   "type": "plant",
+   "x": 45,
+   "y": 49
+  },
+  {
+   "id": "patio-plant-7",
+   "room": "patio",
+   "type": "plant",
+   "x": 57,
+   "y": 49
+  }
+ ],
+ "trees": [
+  [
+   3,
+   3
+  ],
+  [
+   9,
+   6
+  ],
+  [
+   16,
+   2
+  ],
+  [
+   22,
+   10
+  ],
+  [
+   12,
+   14
+  ],
+  [
+   24,
+   18
+  ],
+  [
+   70,
+   4
+  ],
+  [
+   77,
+   9
+  ],
+  [
+   84,
+   3
+  ],
+  [
+   72,
+   16
+  ],
+  [
+   81,
+   18
+  ],
+  [
+   4,
+   21
+  ],
+  [
+   5,
+   57
+  ],
+  [
+   14,
+   57
+  ],
+  [
+   26,
+   57
+  ],
+  [
+   48,
+   57
+  ],
+  [
+   60,
+   57
+  ],
+  [
+   72,
+   57
+  ],
+  [
+   83,
+   57
+  ]
+ ]
+}

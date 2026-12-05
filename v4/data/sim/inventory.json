@@ -1,0 +1,1763 @@
+{
+ "version": 1,
+ "note": "SAMPLE DATA for v1. Replace with the lab's real items. Statuses: available, in use, running low, broken, missing. Sample dates: some entries are older on purpose so the check-up list has something in it.",
+ "statuses": [
+  "available",
+  "in use",
+  "running low",
+  "broken",
+  "missing"
+ ],
+ "slots": [
+  {
+   "id": "ms-shelf-n1#1",
+   "furniture": "ms-shelf-n1",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-n1#2",
+   "furniture": "ms-shelf-n1",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-n1#3",
+   "furniture": "ms-shelf-n1",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-n2#1",
+   "furniture": "ms-shelf-n2",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-n2#2",
+   "furniture": "ms-shelf-n2",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-n2#3",
+   "furniture": "ms-shelf-n2",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-n3#1",
+   "furniture": "ms-shelf-n3",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-n3#2",
+   "furniture": "ms-shelf-n3",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-n3#3",
+   "furniture": "ms-shelf-n3",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-n4#1",
+   "furniture": "ms-shelf-n4",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-n4#2",
+   "furniture": "ms-shelf-n4",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-n4#3",
+   "furniture": "ms-shelf-n4",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-n5#1",
+   "furniture": "ms-shelf-n5",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-n5#2",
+   "furniture": "ms-shelf-n5",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-n5#3",
+   "furniture": "ms-shelf-n5",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-n6#1",
+   "furniture": "ms-shelf-n6",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-n6#2",
+   "furniture": "ms-shelf-n6",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-n6#3",
+   "furniture": "ms-shelf-n6",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-w1#1",
+   "furniture": "ms-shelf-w1",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-w1#2",
+   "furniture": "ms-shelf-w1",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-w1#3",
+   "furniture": "ms-shelf-w1",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-e1#1",
+   "furniture": "ms-shelf-e1",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-e1#2",
+   "furniture": "ms-shelf-e1",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-e1#3",
+   "furniture": "ms-shelf-e1",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-w2#1",
+   "furniture": "ms-shelf-w2",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-w2#2",
+   "furniture": "ms-shelf-w2",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-w2#3",
+   "furniture": "ms-shelf-w2",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-e2#1",
+   "furniture": "ms-shelf-e2",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-e2#2",
+   "furniture": "ms-shelf-e2",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-e2#3",
+   "furniture": "ms-shelf-e2",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-w3#1",
+   "furniture": "ms-shelf-w3",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-w3#2",
+   "furniture": "ms-shelf-w3",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-w3#3",
+   "furniture": "ms-shelf-w3",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-shelf-e3#1",
+   "furniture": "ms-shelf-e3",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-shelf-e3#2",
+   "furniture": "ms-shelf-e3",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-shelf-e3#3",
+   "furniture": "ms-shelf-e3",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "ms-robot-1#1",
+   "furniture": "ms-robot-1",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "ms-robot-1#2",
+   "furniture": "ms-robot-1",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "ms-robot-4#1",
+   "furniture": "ms-robot-4",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "ms-robot-4#2",
+   "furniture": "ms-robot-4",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "ms-robot-2#1",
+   "furniture": "ms-robot-2",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "ms-robot-2#2",
+   "furniture": "ms-robot-2",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "ms-robot-5#1",
+   "furniture": "ms-robot-5",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "ms-robot-5#2",
+   "furniture": "ms-robot-5",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "ms-robot-3#1",
+   "furniture": "ms-robot-3",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "ms-robot-3#2",
+   "furniture": "ms-robot-3",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "ms-robot-6#1",
+   "furniture": "ms-robot-6",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "ms-robot-6#2",
+   "furniture": "ms-robot-6",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "ms-shared-table#1",
+   "furniture": "ms-shared-table",
+   "label": "Table top",
+   "order": 1
+  },
+  {
+   "id": "ms-shared-table#2",
+   "furniture": "ms-shared-table",
+   "label": "Under shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-tool-cart-1#1",
+   "furniture": "ms-tool-cart-1",
+   "label": "Top tray",
+   "order": 1
+  },
+  {
+   "id": "ms-tool-cart-1#2",
+   "furniture": "ms-tool-cart-1",
+   "label": "Drawer 1",
+   "order": 2
+  },
+  {
+   "id": "ms-tool-cart-1#3",
+   "furniture": "ms-tool-cart-1",
+   "label": "Drawer 2",
+   "order": 3
+  },
+  {
+   "id": "ms-tool-cart-1#4",
+   "furniture": "ms-tool-cart-1",
+   "label": "Drawer 3",
+   "order": 4
+  },
+  {
+   "id": "ms-rack-1#1",
+   "furniture": "ms-rack-1",
+   "label": "Shelf 1",
+   "order": 1
+  },
+  {
+   "id": "ms-rack-1#2",
+   "furniture": "ms-rack-1",
+   "label": "Shelf 2",
+   "order": 2
+  },
+  {
+   "id": "ms-rack-1#3",
+   "furniture": "ms-rack-1",
+   "label": "Shelf 3",
+   "order": 3
+  },
+  {
+   "id": "ms-rack-2#1",
+   "furniture": "ms-rack-2",
+   "label": "Shelf 1",
+   "order": 1
+  },
+  {
+   "id": "ms-rack-2#2",
+   "furniture": "ms-rack-2",
+   "label": "Shelf 2",
+   "order": 2
+  },
+  {
+   "id": "ms-rack-2#3",
+   "furniture": "ms-rack-2",
+   "label": "Shelf 3",
+   "order": 3
+  },
+  {
+   "id": "ms-printer-1#1",
+   "furniture": "ms-printer-1",
+   "label": "Printer",
+   "order": 1
+  },
+  {
+   "id": "ms-printer-2#1",
+   "furniture": "ms-printer-2",
+   "label": "Printer",
+   "order": 1
+  },
+  {
+   "id": "ms-filament#1",
+   "furniture": "ms-filament",
+   "label": "Rack",
+   "order": 1
+  },
+  {
+   "id": "ms-cabinet-1#1",
+   "furniture": "ms-cabinet-1",
+   "label": "Upper shelf",
+   "order": 1
+  },
+  {
+   "id": "ms-cabinet-1#2",
+   "furniture": "ms-cabinet-1",
+   "label": "Lower shelf",
+   "order": 2
+  },
+  {
+   "id": "ms-tool-cart-2#1",
+   "furniture": "ms-tool-cart-2",
+   "label": "Top tray",
+   "order": 1
+  },
+  {
+   "id": "ms-tool-cart-2#2",
+   "furniture": "ms-tool-cart-2",
+   "label": "Drawer 1",
+   "order": 2
+  },
+  {
+   "id": "ms-tool-cart-2#3",
+   "furniture": "ms-tool-cart-2",
+   "label": "Drawer 2",
+   "order": 3
+  },
+  {
+   "id": "ms-tool-cart-2#4",
+   "furniture": "ms-tool-cart-2",
+   "label": "Drawer 3",
+   "order": 4
+  },
+  {
+   "id": "cnc-router-1#1",
+   "furniture": "cnc-router-1",
+   "label": "Machine",
+   "order": 1
+  },
+  {
+   "id": "cnc-router-1#2",
+   "furniture": "cnc-router-1",
+   "label": "Tool holder",
+   "order": 2
+  },
+  {
+   "id": "cnc-rack-1#1",
+   "furniture": "cnc-rack-1",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "cnc-rack-1#2",
+   "furniture": "cnc-rack-1",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "cnc-rack-1#3",
+   "furniture": "cnc-rack-1",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "cnc-bench-1#1",
+   "furniture": "cnc-bench-1",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "cnc-bench-1#2",
+   "furniture": "cnc-bench-1",
+   "label": "Pegboard",
+   "order": 2
+  },
+  {
+   "id": "cnc-router-2#1",
+   "furniture": "cnc-router-2",
+   "label": "Machine",
+   "order": 1
+  },
+  {
+   "id": "cnc-router-2#2",
+   "furniture": "cnc-router-2",
+   "label": "Tool holder",
+   "order": 2
+  },
+  {
+   "id": "cnc-cabinet#1",
+   "furniture": "cnc-cabinet",
+   "label": "Upper shelf",
+   "order": 1
+  },
+  {
+   "id": "cnc-cabinet#2",
+   "furniture": "cnc-cabinet",
+   "label": "Lower shelf",
+   "order": 2
+  },
+  {
+   "id": "wood-shelf-1#1",
+   "furniture": "wood-shelf-1",
+   "label": "Top shelf",
+   "order": 1
+  },
+  {
+   "id": "wood-shelf-1#2",
+   "furniture": "wood-shelf-1",
+   "label": "Middle shelf",
+   "order": 2
+  },
+  {
+   "id": "wood-shelf-1#3",
+   "furniture": "wood-shelf-1",
+   "label": "Bottom shelf",
+   "order": 3
+  },
+  {
+   "id": "wood-saw#1",
+   "furniture": "wood-saw",
+   "label": "Machine",
+   "order": 1
+  },
+  {
+   "id": "wood-rack#1",
+   "furniture": "wood-rack",
+   "label": "Shelf 1",
+   "order": 1
+  },
+  {
+   "id": "wood-rack#2",
+   "furniture": "wood-rack",
+   "label": "Shelf 2",
+   "order": 2
+  },
+  {
+   "id": "wood-rack#3",
+   "furniture": "wood-rack",
+   "label": "Shelf 3",
+   "order": 3
+  },
+  {
+   "id": "wood-bench-1#1",
+   "furniture": "wood-bench-1",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "wood-bench-1#2",
+   "furniture": "wood-bench-1",
+   "label": "Pegboard",
+   "order": 2
+  },
+  {
+   "id": "wood-bench-2#1",
+   "furniture": "wood-bench-2",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "wood-bench-2#2",
+   "furniture": "wood-bench-2",
+   "label": "Pegboard",
+   "order": 2
+  },
+  {
+   "id": "wood-cart#1",
+   "furniture": "wood-cart",
+   "label": "Top tray",
+   "order": 1
+  },
+  {
+   "id": "wood-cart#2",
+   "furniture": "wood-cart",
+   "label": "Drawer 1",
+   "order": 2
+  },
+  {
+   "id": "wood-cart#3",
+   "furniture": "wood-cart",
+   "label": "Drawer 2",
+   "order": 3
+  },
+  {
+   "id": "wood-cart#4",
+   "furniture": "wood-cart",
+   "label": "Drawer 3",
+   "order": 4
+  },
+  {
+   "id": "staff-cabinet#1",
+   "furniture": "staff-cabinet",
+   "label": "Upper shelf",
+   "order": 1
+  },
+  {
+   "id": "staff-cabinet#2",
+   "furniture": "staff-cabinet",
+   "label": "Lower shelf",
+   "order": 2
+  },
+  {
+   "id": "elec-solder-1#1",
+   "furniture": "elec-solder-1",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "elec-solder-1#2",
+   "furniture": "elec-solder-1",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "elec-solder-2#1",
+   "furniture": "elec-solder-2",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "elec-solder-2#2",
+   "furniture": "elec-solder-2",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "elec-scope#1",
+   "furniture": "elec-scope",
+   "label": "Bench top",
+   "order": 1
+  },
+  {
+   "id": "elec-scope#2",
+   "furniture": "elec-scope",
+   "label": "Drawer",
+   "order": 2
+  },
+  {
+   "id": "elec-rack#1",
+   "furniture": "elec-rack",
+   "label": "Shelf 1",
+   "order": 1
+  },
+  {
+   "id": "elec-rack#2",
+   "furniture": "elec-rack",
+   "label": "Shelf 2",
+   "order": 2
+  },
+  {
+   "id": "elec-rack#3",
+   "furniture": "elec-rack",
+   "label": "Shelf 3",
+   "order": 3
+  },
+  {
+   "id": "elec-cabinet#1",
+   "furniture": "elec-cabinet",
+   "label": "Upper shelf",
+   "order": 1
+  },
+  {
+   "id": "elec-cabinet#2",
+   "furniture": "elec-cabinet",
+   "label": "Lower shelf",
+   "order": 2
+  }
+ ],
+ "items": [
+  {
+   "id": "m3-screws",
+   "name": "M3 screw assortment",
+   "category": "hardware",
+   "unit": "boxes",
+   "tags": [
+    "fastener",
+    "bolt",
+    "nut"
+   ],
+   "min": 2
+  },
+  {
+   "id": "zip-ties",
+   "name": "Zip ties",
+   "category": "consumables",
+   "unit": "packs",
+   "tags": [
+    "cable tie"
+   ],
+   "min": 3
+  },
+  {
+   "id": "ds-tape",
+   "name": "Double-sided tape",
+   "category": "consumables",
+   "unit": "rolls",
+   "tags": [
+    "adhesive"
+   ],
+   "min": 2
+  },
+  {
+   "id": "arduino-uno",
+   "name": "Arduino Uno",
+   "category": "electronics",
+   "unit": "boards",
+   "tags": [
+    "microcontroller",
+    "board"
+   ],
+   "tutorial": "arduino-first-sketch",
+   "datasheet": "https://docs.arduino.cc/hardware/uno-rev3/"
+  },
+  {
+   "id": "rpi-4",
+   "name": "Raspberry Pi 4",
+   "category": "electronics",
+   "unit": "boards",
+   "tags": [
+    "computer",
+    "sbc",
+    "pi"
+   ],
+   "datasheet": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+  },
+  {
+   "id": "servo-sg90",
+   "name": "Micro servo (SG90 size)",
+   "category": "robotics",
+   "unit": "pcs",
+   "tags": [
+    "motor",
+    "servo"
+   ],
+   "min": 10
+  },
+  {
+   "id": "jumper-wires",
+   "name": "Jumper wires",
+   "category": "electronics",
+   "unit": "packs",
+   "tags": [
+    "dupont",
+    "wire",
+    "cable"
+   ],
+   "min": 5
+  },
+  {
+   "id": "breadboard",
+   "name": "Breadboard",
+   "category": "electronics",
+   "unit": "pcs",
+   "tags": [
+    "prototyping"
+   ],
+   "min": 5
+  },
+  {
+   "id": "glue-gun",
+   "name": "Hot glue gun",
+   "category": "tools",
+   "unit": "pcs",
+   "tags": [
+    "glue",
+    "hot glue"
+   ],
+   "tutorial": "hot-glue-gun"
+  },
+  {
+   "id": "glue-sticks",
+   "name": "Hot glue sticks",
+   "category": "consumables",
+   "unit": "bags",
+   "tags": [
+    "glue",
+    "hot glue"
+   ],
+   "min": 2
+  },
+  {
+   "id": "calipers",
+   "name": "Digital calipers",
+   "category": "tools",
+   "unit": "pcs",
+   "tags": [
+    "measure",
+    "measuring"
+   ],
+   "tutorial": "calipers"
+  },
+  {
+   "id": "multimeter",
+   "name": "Multimeter",
+   "category": "tools",
+   "unit": "pcs",
+   "tags": [
+    "meter",
+    "measure",
+    "voltage"
+   ],
+   "tutorial": "multimeter"
+  },
+  {
+   "id": "safety-glasses",
+   "name": "Safety glasses",
+   "category": "safety",
+   "unit": "pairs",
+   "tags": [
+    "goggles",
+    "eye protection"
+   ],
+   "min": 10
+  },
+  {
+   "id": "hex-keys",
+   "name": "Hex key set",
+   "category": "tools",
+   "unit": "sets",
+   "tags": [
+    "allen key",
+    "allen"
+   ]
+  },
+  {
+   "id": "screwdrivers",
+   "name": "Screwdriver set",
+   "category": "tools",
+   "unit": "sets",
+   "tags": [
+    "screwdriver",
+    "phillips"
+   ]
+  },
+  {
+   "id": "drill",
+   "name": "Cordless drill",
+   "category": "tools",
+   "unit": "pcs",
+   "tags": [
+    "driver",
+    "power tool"
+   ]
+  },
+  {
+   "id": "wire-strippers",
+   "name": "Wire strippers",
+   "category": "tools",
+   "unit": "pcs",
+   "tags": [
+    "wire",
+    "strip"
+   ]
+  },
+  {
+   "id": "robot-arm",
+   "name": "Desktop robot arm",
+   "category": "robotics",
+   "unit": "pcs",
+   "tags": [
+    "robot",
+    "arm"
+   ],
+   "tutorial": "robot-arm"
+  },
+  {
+   "id": "printer",
+   "name": "3D printer",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "printer",
+    "fdm",
+    "print"
+   ],
+   "tutorial": "3d-printer"
+  },
+  {
+   "id": "pla-white",
+   "name": "PLA filament, white",
+   "category": "consumables",
+   "unit": "spools",
+   "tags": [
+    "filament",
+    "pla",
+    "print"
+   ],
+   "min": 3
+  },
+  {
+   "id": "pla-black",
+   "name": "PLA filament, black",
+   "category": "consumables",
+   "unit": "spools",
+   "tags": [
+    "filament",
+    "pla",
+    "print"
+   ],
+   "min": 3
+  },
+  {
+   "id": "petg",
+   "name": "PETG filament",
+   "category": "consumables",
+   "unit": "spools",
+   "tags": [
+    "filament",
+    "petg",
+    "print"
+   ],
+   "min": 2
+  },
+  {
+   "id": "acrylic",
+   "name": "Acrylic sheet, 3 mm",
+   "category": "materials",
+   "unit": "sheets",
+   "tags": [
+    "plastic",
+    "sheet"
+   ],
+   "min": 5
+  },
+  {
+   "id": "cardboard",
+   "name": "Cardboard sheets",
+   "category": "materials",
+   "unit": "sheets",
+   "tags": [
+    "prototype",
+    "sheet"
+   ]
+  },
+  {
+   "id": "chargers",
+   "name": "Laptop chargers (USB-C)",
+   "category": "electronics",
+   "unit": "pcs",
+   "tags": [
+    "charger",
+    "power",
+    "usb-c"
+   ]
+  },
+  {
+   "id": "tripod",
+   "name": "Camera tripod",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "camera",
+    "photo"
+   ]
+  },
+  {
+   "id": "monitor",
+   "name": "Bench monitor",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "screen",
+    "display"
+   ]
+  },
+  {
+   "id": "cnc-router",
+   "name": "CNC router",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "cnc",
+    "mill",
+    "router"
+   ],
+   "tutorial": "cnc-router"
+  },
+  {
+   "id": "end-mills",
+   "name": "End mills, 1/8 in",
+   "category": "consumables",
+   "unit": "pcs",
+   "tags": [
+    "bit",
+    "cnc",
+    "cutter"
+   ],
+   "min": 4
+  },
+  {
+   "id": "mdf",
+   "name": "MDF sheets",
+   "category": "materials",
+   "unit": "sheets",
+   "tags": [
+    "wood",
+    "board",
+    "sheet"
+   ],
+   "min": 4
+  },
+  {
+   "id": "table-saw",
+   "name": "Table saw",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "saw",
+    "wood"
+   ],
+   "tutorial": "table-saw"
+  },
+  {
+   "id": "wood-glue",
+   "name": "Wood glue",
+   "category": "consumables",
+   "unit": "bottles",
+   "tags": [
+    "glue",
+    "adhesive",
+    "wood"
+   ],
+   "min": 2
+  },
+  {
+   "id": "clamps",
+   "name": "Bar clamps",
+   "category": "tools",
+   "unit": "pcs",
+   "tags": [
+    "clamp",
+    "wood"
+   ]
+  },
+  {
+   "id": "sandpaper",
+   "name": "Sandpaper assortment",
+   "category": "consumables",
+   "unit": "packs",
+   "tags": [
+    "sanding",
+    "abrasive",
+    "wood"
+   ],
+   "min": 3
+  },
+  {
+   "id": "plywood",
+   "name": "Plywood, 1/4 in",
+   "category": "materials",
+   "unit": "sheets",
+   "tags": [
+    "wood",
+    "sheet",
+    "board"
+   ],
+   "min": 4
+  },
+  {
+   "id": "solder-station",
+   "name": "Soldering station",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "solder",
+    "iron",
+    "soldering iron"
+   ],
+   "tutorial": "soldering"
+  },
+  {
+   "id": "solder-wire",
+   "name": "Solder wire",
+   "category": "consumables",
+   "unit": "rolls",
+   "tags": [
+    "solder"
+   ],
+   "min": 2
+  },
+  {
+   "id": "flux-pen",
+   "name": "Flux pen",
+   "category": "consumables",
+   "unit": "pcs",
+   "tags": [
+    "flux",
+    "solder"
+   ],
+   "min": 2
+  },
+  {
+   "id": "resistor-kit",
+   "name": "Resistor kit",
+   "category": "electronics",
+   "unit": "kits",
+   "tags": [
+    "resistor",
+    "10k",
+    "ohm",
+    "component"
+   ]
+  },
+  {
+   "id": "oscilloscope",
+   "name": "Oscilloscope",
+   "category": "equipment",
+   "unit": "pcs",
+   "tags": [
+    "scope",
+    "measure",
+    "signal"
+   ],
+   "tutorial": "oscilloscope"
+  },
+  {
+   "id": "heat-shrink",
+   "name": "Heat shrink kit",
+   "category": "consumables",
+   "unit": "kits",
+   "tags": [
+    "heat shrink",
+    "wire"
+   ],
+   "min": 1
+  },
+  {
+   "id": "first-aid",
+   "name": "First aid kit",
+   "category": "safety",
+   "unit": "kits",
+   "tags": [
+    "first aid",
+    "bandage"
+   ]
+  },
+  {
+   "id": "spare-filament",
+   "name": "Spare filament box",
+   "category": "consumables",
+   "unit": "boxes",
+   "tags": [
+    "filament",
+    "spare"
+   ]
+  }
+ ],
+ "stock": [
+  {
+   "id": "st-001",
+   "item": "m3-screws",
+   "slot": "ms-shelf-n1#1",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-002",
+   "item": "zip-ties",
+   "slot": "ms-shelf-n1#2",
+   "qty": 10,
+   "status": "available",
+   "updated": "2026-10-27T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-003",
+   "item": "ds-tape",
+   "slot": "ms-shelf-n1#3",
+   "qty": 6,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-004",
+   "item": "arduino-uno",
+   "slot": "ms-shelf-n2#1",
+   "qty": 12,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-005",
+   "item": "rpi-4",
+   "slot": "ms-shelf-n2#2",
+   "qty": 6,
+   "status": "available",
+   "updated": "2026-10-06T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-006",
+   "item": "servo-sg90",
+   "slot": "ms-shelf-n2#3",
+   "qty": 30,
+   "status": "available",
+   "updated": "2026-10-25T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-007",
+   "item": "jumper-wires",
+   "slot": "ms-shelf-n3#1",
+   "qty": 15,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-008",
+   "item": "breadboard",
+   "slot": "ms-shelf-n3#2",
+   "qty": 20,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-009",
+   "item": "glue-gun",
+   "slot": "ms-shelf-n4#1",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-010",
+   "item": "glue-sticks",
+   "slot": "ms-shelf-n4#2",
+   "qty": 1,
+   "status": "running low",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-011",
+   "item": "calipers",
+   "slot": "ms-shelf-n5#1",
+   "qty": 3,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-012",
+   "item": "multimeter",
+   "slot": "ms-shelf-n5#2",
+   "qty": 5,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-013",
+   "item": "safety-glasses",
+   "slot": "ms-shelf-n6#1",
+   "qty": 25,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-014",
+   "item": "hex-keys",
+   "slot": "ms-shelf-w1#1",
+   "qty": 3,
+   "status": "available",
+   "updated": "2026-10-17T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-015",
+   "item": "screwdrivers",
+   "slot": "ms-shelf-w1#2",
+   "qty": 3,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-016",
+   "item": "acrylic",
+   "slot": "ms-shelf-w2#1",
+   "qty": 10,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-017",
+   "item": "cardboard",
+   "slot": "ms-shelf-w2#3",
+   "qty": 20,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-018",
+   "item": "chargers",
+   "slot": "ms-shelf-e1#1",
+   "qty": 8,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-019",
+   "item": "tripod",
+   "slot": "ms-shelf-e2#1",
+   "qty": 2,
+   "status": "available",
+   "updated": "2026-10-07T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-020",
+   "item": "drill",
+   "slot": "ms-tool-cart-1#1",
+   "qty": 2,
+   "status": "available",
+   "updated": "2026-10-09T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-021",
+   "item": "hex-keys",
+   "slot": "ms-tool-cart-1#2",
+   "qty": 2,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-022",
+   "item": "wire-strippers",
+   "slot": "ms-tool-cart-1#3",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-023",
+   "item": "screwdrivers",
+   "slot": "ms-tool-cart-2#2",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-024",
+   "item": "multimeter",
+   "slot": "ms-tool-cart-2#1",
+   "qty": 1,
+   "status": "broken",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-025",
+   "item": "robot-arm",
+   "slot": "ms-robot-1#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-026",
+   "item": "monitor",
+   "slot": "ms-robot-1#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-10-04T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-027",
+   "item": "robot-arm",
+   "slot": "ms-robot-2#1",
+   "qty": 1,
+   "status": "in use",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-028",
+   "item": "monitor",
+   "slot": "ms-robot-2#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-029",
+   "item": "robot-arm",
+   "slot": "ms-robot-3#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-030",
+   "item": "monitor",
+   "slot": "ms-robot-3#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-031",
+   "item": "robot-arm",
+   "slot": "ms-robot-4#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-10-02T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-032",
+   "item": "monitor",
+   "slot": "ms-robot-4#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-033",
+   "item": "robot-arm",
+   "slot": "ms-robot-5#1",
+   "qty": 1,
+   "status": "in use",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-034",
+   "item": "monitor",
+   "slot": "ms-robot-5#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-035",
+   "item": "robot-arm",
+   "slot": "ms-robot-6#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-036",
+   "item": "monitor",
+   "slot": "ms-robot-6#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-10-09T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-037",
+   "item": "printer",
+   "slot": "ms-printer-1#1",
+   "qty": 1,
+   "status": "in use",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-038",
+   "item": "printer",
+   "slot": "ms-printer-2#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-039",
+   "item": "pla-white",
+   "slot": "ms-filament#1",
+   "qty": 6,
+   "status": "available",
+   "updated": "2026-10-08T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-040",
+   "item": "pla-black",
+   "slot": "ms-filament#1",
+   "qty": 2,
+   "status": "running low",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-041",
+   "item": "petg",
+   "slot": "ms-filament#1",
+   "qty": 3,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-042",
+   "item": "acrylic",
+   "slot": "ms-rack-1#1",
+   "qty": 5,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-043",
+   "item": "cardboard",
+   "slot": "ms-rack-1#2",
+   "qty": 15,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-044",
+   "item": "plywood",
+   "slot": "ms-rack-2#1",
+   "qty": 6,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-045",
+   "item": "chargers",
+   "slot": "ms-cabinet-1#1",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-046",
+   "item": "tripod",
+   "slot": "ms-cabinet-1#2",
+   "qty": 1,
+   "status": "missing",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-047",
+   "item": "calipers",
+   "slot": "ms-shared-table#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-048",
+   "item": "cnc-router",
+   "slot": "cnc-router-1#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-049",
+   "item": "end-mills",
+   "slot": "cnc-rack-1#1",
+   "qty": 6,
+   "status": "available",
+   "updated": "2026-10-27T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-050",
+   "item": "mdf",
+   "slot": "cnc-rack-1#2",
+   "qty": 8,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-051",
+   "item": "safety-glasses",
+   "slot": "cnc-bench-1#1",
+   "qty": 6,
+   "status": "available",
+   "updated": "2026-10-18T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-052",
+   "item": "cnc-router",
+   "slot": "cnc-router-2#1",
+   "qty": 1,
+   "status": "broken",
+   "updated": "2026-10-01T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-053",
+   "item": "end-mills",
+   "slot": "cnc-cabinet#1",
+   "qty": 3,
+   "status": "running low",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-054",
+   "item": "table-saw",
+   "slot": "wood-saw#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-055",
+   "item": "wood-glue",
+   "slot": "wood-rack#1",
+   "qty": 3,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-056",
+   "item": "sandpaper",
+   "slot": "wood-rack#2",
+   "qty": 5,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-057",
+   "item": "plywood",
+   "slot": "wood-shelf-1#1",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-058",
+   "item": "clamps",
+   "slot": "wood-cart#1",
+   "qty": 12,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-059",
+   "item": "safety-glasses",
+   "slot": "wood-bench-1#1",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-060",
+   "item": "spare-filament",
+   "slot": "staff-cabinet#1",
+   "qty": 2,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-061",
+   "item": "first-aid",
+   "slot": "staff-cabinet#2",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-062",
+   "item": "solder-station",
+   "slot": "elec-solder-1#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-10-12T17:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-063",
+   "item": "solder-station",
+   "slot": "elec-solder-2#1",
+   "qty": 1,
+   "status": "in use",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-064",
+   "item": "solder-wire",
+   "slot": "elec-solder-1#2",
+   "qty": 5,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-065",
+   "item": "flux-pen",
+   "slot": "elec-solder-2#2",
+   "qty": 4,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-066",
+   "item": "oscilloscope",
+   "slot": "elec-scope#1",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-067",
+   "item": "resistor-kit",
+   "slot": "elec-rack#1",
+   "qty": 2,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-068",
+   "item": "heat-shrink",
+   "slot": "elec-rack#2",
+   "qty": 1,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  },
+  {
+   "id": "st-069",
+   "item": "breadboard",
+   "slot": "elec-cabinet#1",
+   "qty": 10,
+   "status": "available",
+   "updated": "2026-12-04T00:00:00Z",
+   "by": "seed"
+  }
+ ]
+}
